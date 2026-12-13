@@ -173,10 +173,10 @@ The **Playbook Builder** is its second half, and starts from that JSON file. Add
 
 <p>
   <img src="https://ky-gray-portfolio.vercel.app/assets/dockready-sample-map.webp" alt="DockReady map of a fictional sample site: Dock 1 Ready on the roof, Dock 2 Blocked with an obstacle inside its 15 ft zone" width="380">
-  <img src="https://ky-gray-portfolio.vercel.app/assets/playbook-coverage.webp" alt="Playbook Builder coverage map for a hypothetical stadium sample: two alarm points waiting on a dock that is not Ready, four outside every flight area" width="380">
+  <img src="https://ky-gray-portfolio.vercel.app/assets/playbook-coverage.webp" alt="Playbook Builder coverage step for a fictional distribution center sample: three alarm points waiting on a dock that is not fully ready, three outside every flight area" width="380">
 </p>
 
-[Open DockReady](https://dockready-power-quote.vercel.app/) · [Open the Playbook Builder](https://playbook-builder-delta.vercel.app/) (choose *Load the full SoFi demo*) · [Read the case study](https://ky-gray-portfolio.vercel.app/#dockready)
+[Open DockReady](https://dockready-power-quote.vercel.app/) · [Open the Playbook Builder](https://playbook-builder-delta.vercel.app/) (choose *Load the full demo*) · [Read the case study](https://ky-gray-portfolio.vercel.app/#dockready)
 
 Independent planning tools; not affiliated with or endorsed by Skydio. Sample sites are fictional or hypothetical.
 
