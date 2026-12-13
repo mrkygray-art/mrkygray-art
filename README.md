@@ -164,6 +164,24 @@ Built while studying for the FAA Part 107 remote pilot exam. SkyClear opens on t
 
 `JavaScript` `Leaflet` `FAA ArcGIS Data` `aviationweather.gov` `Vercel Functions` `PWA` `Service Worker` `Geolocation` `Geocoding` `Claude Code`
 
+### 🚁 DockReady + Alarm-to-Drone Response Playbook Builder
+**Can a drone dock go at this site? And when an alarm goes off, what does the drone do?**
+
+**DockReady** is a site assessment for drone docks (Skydio Dock for X10, Dock for X2, Dock for S2 and Dock Lite). A surveyor places dock, radio and obstacle pins on a satellite map and works through site and per-dock checklists for electrical service, networking and mounting, each requirement tied to the Skydio document it came from. Every dock gets an **Install readiness** and a **Flight readiness** result, Ready, Blocked or Unknown, with the reason. It then plans the flight areas (altitude checked against USGS ground elevation), screens FAA airspace, LAANC ceilings and TFRs, drafts a Part 107 waiver and exports a PDF site packet and a one-click site JSON.
+
+The **Playbook Builder** is its second half, and starts from that JSON file. Add the customer's alarm points (access control, video analytics, perimeter sensors, intrusion panels, panic buttons) on the map or from a CSV, and it checks **coverage**: a point is Covered only inside the flight area of a dock that is Ready to install and cleared to fly; otherwise it is Not yet covered or Not covered, with a plain fix. Set the response rules (automatic or approved launch, target time, who confirms the video, what happens next), and it writes the **playbook**: Final or Draft with the reasons, a site map, step-by-step procedures, an integration diagram, an acceptance test plan with pass and fail boxes, open questions grouped by who answers, and compliance notes. It exports as a PDF, a JSON copy and a printable checklist. Two rules run through both apps: nothing is guessed (dock range, travel time and anything DockReady didn't record show **Not verified**), and FAA authorization and waivers stay the operator's decision.
+
+<p>
+  <img src="https://ky-gray-portfolio.vercel.app/assets/dockready-sample-map.webp" alt="DockReady map of a fictional sample site: Dock 1 Ready on the roof, Dock 2 Blocked with an obstacle inside its 15 ft zone" width="380">
+  <img src="https://ky-gray-portfolio.vercel.app/assets/playbook-coverage.webp" alt="Playbook Builder coverage map for a hypothetical stadium sample: two alarm points waiting on a dock that is not Ready, four outside every flight area" width="380">
+</p>
+
+[Open DockReady](https://dockready-power-quote.vercel.app/) · [Open the Playbook Builder](https://playbook-builder-delta.vercel.app/) (choose *Load the full SoFi demo*) · [Read the case study](https://ky-gray-portfolio.vercel.app/#dockready)
+
+Independent planning tools; not affiliated with or endorsed by Skydio. Sample sites are fictional or hypothetical.
+
+`JavaScript` `Leaflet` `Esri World Imagery` `FAA ArcGIS Data` `USGS Elevation` `jsPDF` `Print CSS` `Point-in-Polygon` `Vercel` `Claude Code`
+
 ### 💬 SiteSnap Guide
 **The retrieval chatbot behind SiteSnap's Ask button, built on Cloudflare**
 
